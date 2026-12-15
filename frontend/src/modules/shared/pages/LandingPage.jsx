@@ -475,8 +475,8 @@ function LandingPage() {
           <div className="footer-bottom">
             <div className="footer-copyright">Copyright 2026 © All Rights Reserved | Appzeto 24</div>
             <div className="footer-contacts">
-              <div className="footer-contact-item"><Phone size={14} /><span>91-93-911-911</span></div>
-              <div className="footer-contact-item"><Mail size={14} /><span>customercare@Appzeto 24.com</span></div>
+              <div className="footer-contact-item"><Phone size={14} /><span>+91 90157 02544</span></div>
+              <div className="footer-contact-item"><Mail size={14} /><span>yushigo@gmail.com</span></div>
             </div>
           </div>
         </div>

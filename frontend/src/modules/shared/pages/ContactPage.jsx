@@ -38,9 +38,9 @@ const ContactPage = () => {
                         </div>
                         <h3 className="text-2xl font-bold mb-4">Phone Support</h3>
                         <p className="text-gray-500 mb-6 leading-relaxed">
-                            Call our toll-free line anytime for immediate assistance with your rides or accounts.
+                            Call us anytime for immediate assistance with your rides or accounts.
                         </p>
-                        <p className="text-3xl font-black text-[#1a1a1a]">91-93-911-911</p>
+                        <p className="text-3xl font-black text-[#1a1a1a]">+91 90157 02544</p>
                     </div>
 
                     <div className="bg-white p-10 rounded-3xl shadow-sm border border-gray-100 flex flex-col items-center text-center">
@@ -51,7 +51,7 @@ const ContactPage = () => {
                         <p className="text-gray-500 mb-6 leading-relaxed">
                             Prefer writing? Send us an email and our team will get back to you within 2 hours.
                         </p>
-                        <p className="text-2xl font-bold text-[#FFB300]">customercare@Appzeto 24.com</p>
+                        <p className="text-2xl font-bold text-[#FFB300]">yushigo@gmail.com</p>
                     </div>
 
                     <div className="bg-white p-10 rounded-3xl shadow-sm border border-gray-100 flex flex-col items-center text-center">

@@ -24,7 +24,7 @@ const legalContent = {
     title: 'Terms & Conditions',
     icon: ScrollText,
     intro:
-      'These terms are shown from the latest legal document provided for Appzeto 24 users and include the applicable bike, package, auto, and cab clauses.',
+      'These terms are shown from the latest legal document provided for YushiGo users and include the applicable bike, package, auto, and cab clauses.',
     rawText: termsRawText,
   },
   privacy: {
@@ -32,7 +32,7 @@ const legalContent = {
     title: 'Privacy Policy',
     icon: ShieldCheck,
     intro:
-      'This privacy policy is shown from the latest legal document provided for Appzeto 24 users and explains how information is collected, used, processed, stored, and protected.',
+      'This privacy policy is shown from the latest legal document provided for YushiGo users and explains how information is collected, used, processed, stored, and protected.',
     rawText: privacyRawText,
   },
   refund: {
@@ -40,7 +40,7 @@ const legalContent = {
     title: 'Refund & Cancellation Policy',
     icon: ReceiptText,
     intro:
-      'This page explains refund eligibility, cancellation timelines, and indicative prices for the main vehicle types available on the Appzeto 24  Trawler platform. Refunds are reviewed based on service status, time of cancellation, and payment mode.',
+      'This page explains refund eligibility, cancellation timelines, and indicative prices for the main vehicle types available on the YushiGo platform. Refunds are reviewed based on service status, time of cancellation, and payment mode.',
     sections: [
       {
         title: 'When refunds may be approved',
@@ -54,7 +54,7 @@ const legalContent = {
       {
         title: 'Refund policy overview',
         body:
-          'Appzeto 24  Trawler reviews refund requests on a case-by-case basis to confirm whether the booking was completed, cancelled before service, cancelled after dispatch, or affected by a technical or payment issue. Approved refunds are returned only after internal verification of ride logs, payment status, and service records.',
+          'YushiGo reviews refund requests on a case-by-case basis to confirm whether the booking was completed, cancelled before service, cancelled after dispatch, or affected by a technical or payment issue. Approved refunds are returned only after internal verification of ride logs, payment status, and service records.',
       },
       {
         title: 'Cancellation rules',
@@ -103,7 +103,7 @@ const legalContent = {
         bullets: [
           'Raise the issue through the support team with your booking ID, payment details, and reason for the request.',
           'Submit the request as early as possible after the cancelled or affected booking.',
-          'Appzeto 24   Trawler may ask for screenshots, transaction references, or additional verification before approval.',
+          'YushiGo may ask for screenshots, transaction references, or additional verification before approval.',
         ],
       },
       {
@@ -122,7 +122,7 @@ const legalContent = {
     title: 'Cancellation Policy',
     icon: Scale,
     intro:
-      'This page summarizes how cancellations are handled across Appzeto 24  Trawler booking categories.',
+      'This page summarizes how cancellations are handled across YushiGo booking categories.',
     sections: [
       {
         title: 'General policy',
@@ -196,7 +196,7 @@ const LegalPage = () => {
           </p>
           <div className="mt-8 flex flex-col gap-4 sm:flex-row sm:flex-wrap">
             <a
-              href={`tel:${ownerContact.phone}`}
+              href={`tel:${SUPPORT_INFO.phoneHref}`}
               className="inline-flex items-center gap-3 rounded-2xl border border-white/10 bg-white/5 px-5 py-3 text-sm font-bold text-white transition hover:bg-white/10"
             >
               <Phone size={18} className="text-[#f4b400]" />
